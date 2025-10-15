@@ -1,0 +1,71 @@
+print("Furkan Kayahan")
+
+print("--------")
+x="ahmet"
+y=5
+print(type(x))
+print(type(y))
+print("--------")
+"""Yorum Satırı"""
+liste=[1,5,4,3,7,1,2]
+liste.sort()
+print(liste)
+print("********")
+def selam():
+    print("Selamın Aleyküm")
+selam()
+print("********")
+def topla(x,y):
+    z=x+y
+    print(z)
+topla(1,5)
+print("********")
+class araba():
+    renk="mor"
+    marka="Audi"
+    model="RS6"
+a1=araba()
+print(a1.renk)
+print(a1.marka)
+print(a1.model)
+print("********")
+class isci():
+    yas=20
+    alacak=2000
+
+    def yasaGoreMaasOranla(self):
+        print(self.yas/self.alacak)
+isci1=isci()
+isci1.yasaGoreMaasOranla()
+print("-------")
+#ata sınıf --- parent
+class Animal():
+    def __init__(self):
+        print("hayvan sınıfının yapıcı metotu")
+    def sesCikar(self):
+        print("hav,miyav,aaaiii....")
+    def hareket(self):
+        print("zıplar,koşar,yürür..")
+class kedi(Animal):
+    def __init__(self):
+        super().__init__()
+        print("kedi sınıfı oluşturuldu")
+    def sesCikar(self):
+        print("miyav")
+    def DokuzCan(self): #diğer hayvanlardan ayrılan bir fonksiyon :D
+        print("Her ölümden sonra bir canı gider")
+k1=kedi()
+k1.sesCikar() 
+k1.hareket()
+k1.DokuzCan()
+class Animal():
+
+    def sesVer(self):
+        print("ses çıkıyor")
+class kedi(Animal):
+    def sesVer(self):
+        print("Miyav")
+a=Animal()
+a.sesVer()
+k=kedi()
+k.sesVer()
